@@ -79,6 +79,14 @@ node lib/prompt-engineer.cjs next      # the next prompt to run
 
 ---
 
+## See it run
+
+<p align="center">
+  <img src="assets/product.svg" alt="Prompt Engineer — product shot" width="100%">
+</p>
+
+---
+
 ## Repository layout
 
 ```
@@ -89,6 +97,19 @@ prompt-engineer/
 │   └── demo.cjs            ← register, get rejected, link a child; all deterministic
 └── data/                   ← prompt index + generation log + genealogy (gitignored, auto-created)
 ```
+
+---
+
+## Concepts
+
+| Concept | Meaning |
+|---|---|
+| **6-dim rubric** | Specificity, depth potential, generativity, self-evolution, originality, grounding — every registered prompt is scored on all six. |
+| **Hard floor** | register() throws below the floor. A weak prompt is refused at the door, not stored and forgotten. |
+| **Anti-pattern scan** | Flags comfort-zone repetition, grandiosity-without-action, obesity, and self-congratulation — the four ways self-authored prompts rot. |
+| **Genealogy** | Every revision links parent → child, so you can trace how a prompt line evolved and which branches paid off. |
+| **Surfacer** | The next prompt to run is ranked by quality × recency — good and fresh beats good and stale. |
+| **Auto-versioning** | Same intent, new text → a new version, never an overwrite. |
 
 ---
 
