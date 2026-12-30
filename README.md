@@ -20,6 +20,18 @@ The demo sets a minimum score of 7. A detailed request to audit a dataset scores
 
 The score measures features of the writing. Test the resulting answers on real tasks before adopting a prompt.
 
+## Keep regional support prompts tied to their original instructions
+
+After copying the same support prompt into several chats, it becomes hard to tell which version each team adapted. A draft titled “final” may predate the latest returns policy.
+
+**Worked example** — Register an approved base prompt that asks for the policy source, return window and any exceptions. Save a qualifying regional variation with the original ID as its parent. Inspect the new record and follow that ID back to the base. If either draft falls below your chosen writing score, revise it before registration.
+
+**What you gain** — Compare the two instructions side by side, then test both on an item bought exactly at the return deadline. That reveals which wording handles the exception.
+
+**When to keep it simple** — Keep a plain text note for one reusable prompt. A writing score cannot certify policy accuracy.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <details>
 <summary><strong>Technical overview</strong></summary>
 
