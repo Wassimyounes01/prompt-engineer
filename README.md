@@ -6,10 +6,29 @@
 
 <h1 align="center">✍️ Prompt Engineer</h1>
 
+Keep a library of AI instructions and check new drafts before adding them. You can trace a follow-up prompt back to its original and see which writing criteria each one met.
+
+## Which prompt deserves a place in the library?
+
+The demo sets a minimum score of 7. A detailed request to audit a dataset scores 8 and enters the library. A string of self-praise scores 3.5 and is rejected. A follow-up plan then links back to the accepted draft.
+
+- **Review generated instructions** — Inspect the six scores before adding a new draft. A weak specificity score gives the writer a concrete reason to add actions or evidence.
+- **Track a family of prompts** — Link a request for repairs to the original audit instructions. A teammate can recover the earlier draft without guessing which file came first.
+
+> [!TIP]
+> Run `node examples/demo.cjs` and compare the `PASS`, `REJECT` and `CHILD` lines with the [three sample drafts](examples/demo.cjs).
+
+The score measures features of the writing. Test the resulting answers on real tasks before adopting a prompt.
+
+<details>
+<summary><strong>Technical overview</strong></summary>
+
 <p align="center">
   <b>A registry for machine-authored prompts that scores every one against a 6-dimension quality rubric, refuses the ones below the floor, flags comfort-zone and grandiosity anti-patterns, versions them, and tracks parent→child lineage — so a system that writes its own prompts gets measurably better at it.</b><br>
   <sub>Prompt Engineer is the discipline layer for prompts an agent writes for itself. Every prompt is scored on six dimensions (specificity, depth, generativity, self-evolution, originality, grounding), and one below the rubric floor is REJECTED, not saved — the gate is real, not decoration. An anti-pattern scan catches the failure modes of self-authored prompts: repeating the same category, grandiosity with no concrete actions, obesity, and self-congratulation with no adversarial challenge. Approved prompts are auto-versioned, indexed, and linked into a parent→child genealogy, and a surfacing ranker picks the next one to run by quality × recency so good new prompts aren't starved and old great ones don't rot. Pure Node, zero dependencies; categories, patterns, and the rubric floor are all configurable, and a deterministic demo runs the whole loop with no API key.</sub>
 </p>
+
+</details>
 
 <p align="center">
 <img src="https://img.shields.io/badge/license-MIT-E0A356" alt="MIT">
